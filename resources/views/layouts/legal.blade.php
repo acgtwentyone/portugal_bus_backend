@@ -234,9 +234,6 @@
     </div>
 
     <footer>
-        <div style="margin-bottom: 1rem; opacity: 0.6;">
-            <img src="{{ asset('assets/stcp_logo.png') }}" alt="STCP Logo" style="height: 30px; filter: grayscale(1) brightness(2);">
-        </div>
         &copy; {{ date('Y') }} Portugal Bus. {{ __('legal.developed_by') }} Acg.
     </footer>
 </body>

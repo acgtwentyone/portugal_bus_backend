@@ -54,4 +54,18 @@ class LandingLegalTest extends TestCase
             ->assertSee(__('legal.legal_last_updated_date', [], 'pt'))
             ->assertDontSee(now()->format('d/m/Y'));
     }
+
+    /** O logótipo da STCP no rodapé sugeria uma ligação oficial que não existe. */
+    #[DataProvider('pages')]
+    public function test_pages_do_not_show_third_party_logos(string $path): void
+    {
+        $this->get($this->url($path, 'pt'))
+            ->assertOk()
+            ->assertDontSee('stcp_logo', false);
+    }
+
+    public static function pages(): array
+    {
+        return [['/'], ['/privacy'], ['/terms'], ['/privacy_policy']];
+    }
 }

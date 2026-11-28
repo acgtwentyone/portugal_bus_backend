@@ -55,7 +55,7 @@ return [
     <br><br>
     All information provided by the application is for general informational purposes only. While we make every effort to ensure the accuracy of real-time arrivals and schedules, the data is provided "as is" and we cannot guarantee its 100% accuracy, completeness, or reliability due to traffic conditions, technical service issues, or external data provider updates. 
     <br><br>
-    All product names, logos, and brands (including those of <strong>STCP</strong> and <strong>UNIR</strong>) are property of their respective owners. Their use in this application and associated web pages is for identification and informational purposes only, and does not imply any endorsement or official affiliation. These assets have been sourced from public domain materials.',
+    All product names, logos, and brands (including those of <strong>STCP</strong> and <strong>UNIR</strong>) are property of their respective owners. Their use in this application and associated web pages is for identification and informational purposes only, and does not imply any endorsement or official affiliation.',
 
     'landing_hero_title' => 'Porto buses, in the palm of your hand.',
     'landing_hero_subtitle' => 'Check real-time STCP arrivals and UNIR schedules, save your favorite stops, and plan your trips simply and quickly.',

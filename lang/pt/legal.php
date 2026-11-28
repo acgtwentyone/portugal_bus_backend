@@ -55,7 +55,7 @@ return [
     <br><br>
     Toda a informação fornecida pela aplicação é apenas para fins informativos gerais. Embora façamos todos os esforços para garantir a precisão das chegadas em tempo real e horários, os dados são fornecidos "como estão" e não podemos garantir a sua precisão, integridade ou fiabilidade a 100% devido a condições de trânsito, problemas técnicos de serviço ou atualizações de fornecedores de dados externos.
     <br><br>
-    Todos os nomes de produtos, logótipos e marcas (incluindo os da <strong>STCP</strong> e da <strong>UNIR</strong>) são propriedade dos seus respetivos proprietários. O seu uso nesta aplicação e páginas web associadas é apenas para fins de identificação e informação, não implicando qualquer endosso ou afiliação oficial. Estes ativos foram obtidos de materiais de domínio público.',
+    Todos os nomes de produtos, logótipos e marcas (incluindo os da <strong>STCP</strong> e da <strong>UNIR</strong>) são propriedade dos seus respetivos proprietários. O seu uso nesta aplicação e páginas web associadas é apenas para fins de identificação e informação, não implicando qualquer endosso ou afiliação oficial.',
 
     'landing_hero_title' => 'Os autocarros do Porto, na palma da sua mão.',
     'landing_hero_subtitle' => 'Consulte os tempos de chegada da STCP em tempo real e os horários da UNIR, guarde as suas paragens favoritas e planeie as suas viagens de forma simples e rápida.',
