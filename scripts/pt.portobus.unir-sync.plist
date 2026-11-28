@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Agenda o scripts/sync-unir-to-production.sh no macOS (launchd): domingo às 11:00.
+  Se o Mac estiver desligado/a dormir à hora marcada, corre quando voltar.
+  Instalar: ver scripts/README-unir-sync.md
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>pt.portobus.unir-sync</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/antoniogoncalves/dev/laravel/PortugalBus/scripts/sync-unir-to-production.sh</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Weekday</key>
+    <integer>0</integer>
+    <key>Hour</key>
+    <integer>11</integer>
+    <key>Minute</key>
+    <integer>0</integer>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>/tmp/portobus-unir-sync.out</string>
+  <key>StandardErrorPath</key>
+  <string>/tmp/portobus-unir-sync.err</string>
+</dict>
+</plist>
