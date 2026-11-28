@@ -36,7 +36,12 @@ class LandingLegalTest extends TestCase
             ->assertOk()
             ->assertSee('paragens.amp.pt')
             ->assertSee('stcp.pt')
-            ->assertSee('UNIR');
+            ->assertSee('UNIR')
+            // alertas, notificações, erros e prazos: o que o backend e a app fazem de facto
+            ->assertSee('Firebase Cloud Messaging')
+            ->assertSee('Sentry')
+            ->assertSee('6')
+            ->assertSee('12');
     }
 
     #[DataProvider('languages')]

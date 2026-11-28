@@ -45,3 +45,14 @@ Schedule::command(SyncUnirLines::class)
     ->onSuccess(function () {
         Log::info('Sync UNIR concluído com sucesso.');
     });
+
+// Limpeza de dados (política de privacidade): tokens de notificações sem uso há 6 meses
+// e eventos de uso com mais de 12 meses. Ver DeviceToken/AppEvent::prunable().
+Schedule::command('model:prune', ['--model' => [\App\Models\DeviceToken::class, \App\Models\AppEvent::class]])
+    ->daily()
+    ->at('04:30')
+    ->timezone('Europe/Lisbon')
+    ->withoutOverlapping()
+    ->onFailure(function () {
+        Log::error('Limpeza de dados antigos (model:prune) falhou.');
+    });

@@ -11,6 +11,10 @@
         <li><strong>{{ __('legal.policy_collection_device') }}:</strong> {{ __('legal.policy_collection_device_content') }}</li>
         <li><strong>{{ __('legal.policy_collection_search') }}:</strong> {{ __('legal.policy_collection_search_content') }}</li>
         <li><strong>{{ __('legal.policy_third_parties') }}:</strong> {{ __('legal.policy_third_parties_content') }}</li>
+        <li><strong>{{ __('legal.policy_alerts') }}:</strong> {{ __('legal.policy_alerts_content') }}</li>
+        <li><strong>{{ __('legal.policy_notifications') }}:</strong> {{ __('legal.policy_notifications_content') }}</li>
+        <li><strong>{{ __('legal.policy_usage') }}:</strong> {{ __('legal.policy_usage_content') }}</li>
+        <li><strong>{{ __('legal.policy_retention') }}:</strong> {{ __('legal.policy_retention_content') }}</li>
         <li><strong>{{ __('legal.policy_collection_errors') }}:</strong> {{ __('legal.policy_collection_errors_content') }}</li>
     </ul>
 

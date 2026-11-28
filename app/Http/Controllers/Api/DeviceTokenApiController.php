@@ -13,9 +13,9 @@ class DeviceTokenApiController extends ApiController
      */
     public function store(StoreDeviceTokenRequest $request): JsonResponse
     {
-        DeviceToken::updateOrCreate(
-            ['token' => $request->validated('token')],
-        );
+        $token = DeviceToken::firstOrCreate(['token' => $request->validated('token')]);
+        // Marca o token como "em uso": a limpeza automática apaga os que não são usados há meses.
+        $token->touch();
 
         return response()->json(['status' => 'ok'], 201);
     }
