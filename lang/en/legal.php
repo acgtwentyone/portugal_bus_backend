@@ -35,7 +35,7 @@ return [
     'policy_third_parties' => 'Direct requests to data sources',
     'policy_third_parties_content' => 'To show STCP arrival times and UNIR schedules, the app contacts these operators\' public services (stcp.pt and paragens.amp.pt, from the Porto Metropolitan Area) directly from your phone. These services receive the stop code you look up and your device\'s IP address, as with any visit to their websites. We do not send them any other data about you.',
     'policy_collection_errors' => 'Error Logs',
-    'policy_collection_errors_content' => 'When the app hits an error, it sends a technical report to the Sentry service (device model, OS and app version, and the error description) so we can fix it.',
+    'policy_collection_errors_content' => 'When the app hits an error, it sends a technical report to the Sentry service, hosted in the European Union, so we can fix it. The report includes the device model, the OS and app versions, the error description and the technical steps just before it (screens opened, taps and requests to the data sources). It does not include your name, contact details or location, and the service is set not to store your IP address.',
     'policy_alerts' => 'Arrival alerts',
     'policy_alerts_content' => 'When you turn on an alert, our server stores the stop, the line, the expected arrival time, the lead time you chose, the app language, and a technical notification identifier for your phone (a Firebase Cloud Messaging token, from Google), which is not linked to any account or personal data. The alert is deleted as soon as the notification is sent or once the expected time has passed.',
     'policy_notifications' => 'Notifications',
@@ -54,7 +54,7 @@ return [
     'policy_contact_content' => 'For any questions related to privacy, you can contact the developer through the information provided in the App Store or Play Store.',
 
     // Data da última alteração destes textos (não a data de hoje).
-    'legal_last_updated_date' => '28/11/2026',
+    'legal_last_updated_date' => '09/12/2026',
     'last_updated' => 'Last updated',
     'developed_by' => 'Developed by',
     'all_rights_reserved' => 'All rights reserved.',

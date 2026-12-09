@@ -35,7 +35,7 @@ return [
     'policy_third_parties' => 'Solicitudes directas a las fuentes de datos',
     'policy_third_parties_content' => 'Para mostrar los tiempos de llegada de STCP y los horarios de UNIR, la aplicación contacta directamente, desde su teléfono, los servicios públicos de estos operadores (stcp.pt y paragens.amp.pt, del Área Metropolitana de Oporto). Estos servicios reciben el código de la parada consultada y la dirección IP de su dispositivo, como en cualquier visita a sus sitios web. No les enviamos ningún otro dato sobre usted.',
     'policy_collection_errors' => 'Registros de Errores',
-    'policy_collection_errors_content' => 'Cuando la aplicación encuentra un error, envía un informe técnico al servicio Sentry (modelo del dispositivo, versión del sistema y de la app, y la descripción del error) para que podamos corregirlo.',
+    'policy_collection_errors_content' => 'Cuando la aplicación encuentra un error, envía un informe técnico al servicio Sentry, alojado en la Unión Europea, para que podamos corregirlo. El informe incluye el modelo del dispositivo, las versiones del sistema y de la app, la descripción del error y los pasos técnicos inmediatamente anteriores (pantallas abiertas, toques y solicitudes a las fuentes de datos). No incluye su nombre, datos de contacto ni ubicación, y el servicio está configurado para no guardar la dirección IP.',
     'policy_alerts' => 'Alertas de llegada',
     'policy_alerts_content' => 'Cuando activa una alerta, guardamos en nuestro servidor la parada, la línea, la hora prevista de llegada, la antelación elegida, el idioma de la app y un identificador técnico de notificaciones de su teléfono (token de Firebase Cloud Messaging, de Google), que no está asociado a ninguna cuenta ni a datos personales. La alerta se borra en cuanto se envía la notificación o cuando pasa la hora prevista.',
     'policy_notifications' => 'Notificaciones',
@@ -54,7 +54,7 @@ return [
     'policy_contact_content' => 'Para cualquier pregunta relacionada con la privacidad, puede contactar al desarrollador a través de la información proporcionada en la App Store ou Play Store.',
 
     // Data da última alteração destes textos (não a data de hoje).
-    'legal_last_updated_date' => '28/11/2026',
+    'legal_last_updated_date' => '09/12/2026',
     'last_updated' => 'Última actualización',
     'developed_by' => 'Desarrollado por',
     'all_rights_reserved' => 'Todos los derechos reservados.',

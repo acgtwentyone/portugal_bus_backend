@@ -50,6 +50,28 @@ class LandingLegalTest extends TestCase
         $this->get($this->url('/terms', $lang))->assertOk()->assertSee('UNIR');
     }
 
+    /**
+     * Relatórios de erros (Sentry): dizer o que levam (incluindo os passos antes do erro),
+     * onde ficam e que o IP não é guardado.
+     */
+    public static function errorReportWording(): array
+    {
+        return [
+            ['pt', ['Sentry', 'União Europeia', 'ecrãs', 'endereço IP']],
+            ['en', ['Sentry', 'European Union', 'screens', 'IP address']],
+            ['es', ['Sentry', 'Unión Europea', 'pantallas', 'dirección IP']],
+        ];
+    }
+
+    #[DataProvider('errorReportWording')]
+    public function test_privacy_policy_explains_error_reports(string $lang, array $phrases): void
+    {
+        $response = $this->get($this->url('/privacy_policy', $lang))->assertOk();
+        foreach ($phrases as $phrase) {
+            $response->assertSee($phrase);
+        }
+    }
+
     public function test_last_updated_is_the_date_of_the_texts_not_today(): void
     {
         $this->travelTo(now()->addYear());

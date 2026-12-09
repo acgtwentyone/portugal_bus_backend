@@ -35,7 +35,7 @@ return [
     'policy_third_parties' => 'Pedidos diretos às fontes de dados',
     'policy_third_parties_content' => 'Para mostrar os tempos de chegada da STCP e os horários da UNIR, a aplicação contacta diretamente, a partir do seu telemóvel, os serviços públicos desses operadores (stcp.pt e paragens.amp.pt, da Área Metropolitana do Porto). Esses serviços recebem o código da paragem consultada e o endereço IP do seu dispositivo, como em qualquer acesso aos respetivos sites. Não lhes enviamos nenhum outro dado sobre si.',
     'policy_collection_errors' => 'Logs de Erro',
-    'policy_collection_errors_content' => 'Quando a aplicação encontra um erro, envia um relatório técnico para o serviço Sentry (modelo do dispositivo, versão do sistema e da app, e a descrição do erro), para podermos corrigi-lo.',
+    'policy_collection_errors_content' => 'Quando a aplicação encontra um erro, envia um relatório técnico para o serviço Sentry, alojado na União Europeia, para podermos corrigi-lo. O relatório inclui o modelo do dispositivo, as versões do sistema e da app, a descrição do erro e os passos técnicos imediatamente anteriores (ecrãs abertos, toques e pedidos às fontes de dados). Não inclui o seu nome, contactos nem localização, e o serviço está configurado para não guardar o endereço IP.',
     'policy_alerts' => 'Alertas de chegada',
     'policy_alerts_content' => 'Quando ativa um alerta, guardamos no nosso servidor a paragem, a linha, a hora prevista da chegada, a antecedência escolhida, o idioma da app e um identificador técnico de notificações do seu telemóvel (token do Firebase Cloud Messaging, da Google), que não está associado a nenhuma conta nem a dados pessoais. O alerta é apagado assim que a notificação é enviada ou quando a hora prevista passa.',
     'policy_notifications' => 'Notificações',
@@ -54,7 +54,7 @@ return [
     'policy_contact_content' => 'Para qualquer questão relacionada com a privacidade, pode contactar o desenvolvedor através das informações fornecidas na App Store ou Play Store.',
 
     // Data da última alteração destes textos (não a data de hoje).
-    'legal_last_updated_date' => '28/11/2026',
+    'legal_last_updated_date' => '09/12/2026',
     'last_updated' => 'Última atualização',
     'developed_by' => 'Desenvolvido por',
     'all_rights_reserved' => 'Todos os direitos reservados.',
