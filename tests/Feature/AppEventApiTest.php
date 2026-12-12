@@ -29,6 +29,31 @@ class AppEventApiTest extends TestCase
         $this->assertEquals(['from' => 'stcp', 'to' => 'unir', 'source' => 'lines'], is_array($event->metadata) ? $event->metadata : json_decode($event->metadata, true));
     }
 
+    // PB-130: primeiro uso. Sem identificar o dispositivo: só segundos, origem e rede.
+    public function test_accepts_first_favorite_added(): void
+    {
+        $metadata = ['seconds_since_first_open' => 25, 'source' => 'first_run', 'network' => 'STCP'];
+
+        $this->postJson($this->url('/events'), [
+            'event_type' => 'first_favorite_added',
+            'metadata' => $metadata,
+        ], self::HEADERS)->assertCreated();
+
+        $event = AppEvent::query()->firstOrFail();
+        $this->assertSame('first_favorite_added', $event->event_type instanceof \BackedEnum ? $event->event_type->value : $event->event_type);
+        $this->assertEquals($metadata, is_array($event->metadata) ? $event->metadata : json_decode($event->metadata, true));
+    }
+
+    public function test_accepts_first_run_skipped(): void
+    {
+        $this->postJson($this->url('/events'), [
+            'event_type' => 'first_run_skipped',
+            'metadata' => ['step' => 1],
+        ], self::HEADERS)->assertCreated();
+
+        $this->assertSame(1, AppEvent::query()->count());
+    }
+
     public function test_unknown_event_types_are_rejected(): void
     {
         $this->postJson($this->url('/events'), ['event_type' => 'xpto'], self::HEADERS)
